@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dulight Bakes | Cake • Sweet • Savory</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Loader -->
+    <div class="loader">
+        <div class="loader-cup"></div>
+        <p>Whipping sweetness...</p>
+    </div>
+
+    <!-- Floating background shapes -->
+    <div class="bubble bubble-1"></div>
+    <div class="bubble bubble-2"></div>
+    <div class="bubble bubble-3"></div>
+
+    <header class="header" id="top">
+        <nav class="nav container">
+            <div class="brand">
+                <div class="logo-circle">
+                    <!-- You can replace this text with your actual logo image -->
+                    <img src="img/logo.jpeg" alt="Dulight Bakes Logo">
+                </div>
+                <div class="brand-text">
+                    <h1>Dulight Bakes</h1>
+                    <span>Cake • Sweet • Savory</span>
+                </div>
+            </div>
+
+            <div class="nav-links">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+
+            <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="container hero-inner">
+            <div class="hero-content">
+                <p class="hero-eyebrow">Welcome to Dulight Bakes</p>
+                <h2 class="hero-title">
+                    Sweet moments, <span>freshly baked</span> just for you.
+                </h2>
+                <p class="hero-text">
+                    From fluffy cakes to delicate pastries and savory bites, every piece is hand-crafted with love, butter, and a swirl of happiness.
+                </p>
+                <div class="hero-actions">
+                    <a href="#menu" class="btn primary">Explore Menu</a>
+                    <a href="#contact" class="btn ghost">Order Now</a>
+                </div>
+                <div class="hero-badges">
+                    <div class="badge">
+                        <span>100%</span>
+                        <p>Freshly baked daily</p>
+                    </div>
+                    <div class="badge">
+                        <span>5★</span>
+                        <p>Customer delight</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-cupcake">
+                    <div class="cupcake-top"></div>
+                    <div class="cupcake-bottom"></div>
+                    <div class="sprinkle s1"></div>
+                    <div class="sprinkle s2"></div>
+                    <div class="sprinkle s3"></div>
+                    <div class="heart-floating"></div>
+                </div>
+                <div class="hero-card">
+                    <p>Today’s Special</p>
+                    <h3>Chocolate Bliss Cake</h3>
+                    <span>Rich • Moist • Dreamy</span>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-down">
+            <span></span>
+            <p>Scroll</p>
+        </a>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+        <div class="container section-inner about-inner">
+            <div class="about-text reveal">
+                <h2 class="section-title">Baked with heart</h2>
+                <p>
+                    Dulight Bakes is your cozy neighborhood bakehouse where every recipe is tested, tasted, and perfected with a pinch of love and a lot of buttercream.
+                </p>
+                <p>
+                    Whether it is a birthday, wedding, or a little “treat yourself” moment, our custom cakes, cupcakes, and savories are crafted to make your celebration unforgettable.
+                </p>
+                <ul class="about-list">
+                    <li>Custom-designed celebration cakes</li>
+                    <li>Eggless and sugar-conscious options</li>
+                    <li>Same-day bakes for last-minute cravings</li>
+                </ul>
+            </div>
+            <div class="about-cards reveal">
+                <div class="about-card">
+                    <h3>Fresh Ingredients</h3>
+                    <p>Only real butter, cream, and premium chocolate in every bite.</p>
+                </div>
+                <div class="about-card">
+                    <h3>Perfect for Gifting</h3>
+                    <p>Beautifully packed treats that are as pretty as they are tasty.</p>
+                </div>
+                <div class="about-card">
+                    <h3>Made to Order</h3>
+                    <p>Every cake is baked on order, never from frozen stock.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="section section-alt" id="menu">
+        <div class="container">
+            <h2 class="section-title center">Our sweet & savory menu</h2>
+            <p class="section-sub center">
+                Pick your favorite or mix and match – we frost happiness in every flavor.
+            </p>
+
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-tab="cakes">Cakes</button>
+                <button class="menu-tab" data-tab="cupcakes">Cupcakes</button>
+                <button class="menu-tab" data-tab="savory">Savory Bakes</button>
+            </div>
+
+            <div class="menu-grid" id="menu-cakes">
+                <article class="menu-item">
+                    <h3>Classic Vanilla Cloud</h3>
+                    <p>Soft vanilla sponge layered with silky whipped cream.</p>
+                    <span class="price">Rs. 2,100.00</span>
+                </article>
+                <article class="menu-item">
+                    <h3>Midnight Chocolate</h3>
+                    <p>Rich dark chocolate cake with ganache drip and choco curls.</p>
+                    <span class="price">Rs. 2,400.00</span>
+                </article>
+                <article class="menu-item">
+                    <h3>Red Velvet Romance</h3>
+                    <p>Velvety layers with tangy cream-cheese frosting.</p>
+                    <span class="price">Rs. 3,400.00</span>
+                </article>
+                <article class="menu-item">
+                    <h3>Fruit Garden Delight</h3>
+                    <p>Vanilla sponge topped with seasonal fruits and light cream.</p>
+                    <span class="price">Rs. 2,000.00</span>
+                </article>
+            </div>
+
+            <div class="menu-grid hidden" id="menu-cupcakes">
+                <article class="menu-item">
+                    <h3>Choco Swirl Cupcakes</h3>
+                    <p>Moist chocolate base with creamy two-tone frosting.</p>
+                    <span class="price">Rs. 400.00 / pc</span>
+                </article>
+                <article class="menu-item">
+                    <h3>Strawberry Kiss</h3>
+                    <p>Vanilla cupcakes with real strawberry buttercream.</p>
+                    <span class="price">Rs. 500.00 / pc</span>
+                </article>
+                <article class="menu-item">
+                    <h3>Cookies & Cream</h3>
+                    <p>Crushed cookies folded into frosting on vanilla sponge.</p>
+                    <span class="price">Rs. 800.00 / pc</span>
+                </article>
+                <article class="menu-item">
+                    <h3>Assorted Box (6)</h3>
+                    <p>Chef’s choice of six bestselling flavors.</p>
+                    <span class="price">Rs. 400.00</span>
+                </article>
+            </div>
+
+            <div class="menu-grid hidden" id="menu-savory">
+                <article class="menu-item">
+                    <h3>Cheesy Garlic Bread</h3>
+                    <p>Soft buns loaded with garlic butter and melting cheese.</p>
+                    <span class="price">Rs. 1,100.00</span>
+                </article>
+                <article class="menu-item">
+                    <h3>Veg Puff Pockets</h3>
+                    <p>Flaky pastry stuffed with a spiced vegetable filling.</p>
+                    <span class="price">Rs. 1,200.00 / pc</span>
+                </article>
+                <article class="menu-item">
+                    <h3>Chicken Sausage Rolls</h3>
+                    <p>Golden rolls wrapped around juicy chicken sausages.</p>
+                    <span class="price">Rs. 1,600.00 / pc</span>
+                </article>
+                <article class="menu-item">
+                    <h3>Mini Quiche Box</h3>
+                    <p>Bite-sized buttery tarts with creamy savory fillings.</p>
+                    <span class="price">Rs. 1,700.00</span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section" id="gallery">
+        <div class="container">
+            <h2 class="section-title center">Sweet little gallery</h2>
+            <p class="section-sub center">
+                A peek at the treats that make hearts melt and cameras click.
+            </p>
+
+            <div class="gallery-grid">
+                <div class="gallery-item1" data-caption="Pastel birthday cake">
+
+                </div>
+                <div class="gallery-item2" data-caption="Chocolate drip cake">
+
+                </div>
+                <div class="gallery-item3" data-caption="Wedding tier cake">
+
+                </div>
+                <div class="gallery-item4" data-caption="Mixed cupcakes box">
+
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials / Highlight -->
+    <section class="section section-alt">
+        <div class="container highlight">
+            <div class="highlight-text">
+                <h2 class="section-title">Every bite says “wow”</h2>
+                <p class="section-sub">
+                    “The cake looked stunning and tasted even better. Dulight Bakes has become our family’s celebration ritual.”
+                </p>
+                <p class="highlight-name">— Happy Customer</p>
+            </div>
+            <div class="highlight-rating">
+                <div class="stars">★★★★★</div>
+                <p>Rated 5/5 on sweetness, freshness, and love.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Order -->
+    <section class="section" id="contact">
+        <div class="container contact-inner">
+            <div class="contact-text">
+                <h2 class="section-title">Place your order</h2>
+                <p class="section-sub">
+                    Share your idea, date, and flavor. Dulight Bakes will craft a cake that feels just like you imagined.
+                </p><br>
+                <ul class="contact-list">
+                    <li><strong>Phone:</strong> +94 74 153 6118</li>
+                    <li><strong>Email:</strong> dulightbakes@gmail.com</li>
+                    <li><strong>Location:</strong> No.30 , Piliyandala, Sri Lanka.</li>
+                </ul><br>
+                <p class="tiny">
+                    *You can connect via WhatsApp or Instagram as well. Add actual links once your social pages are ready.
+                </p>
+
+            </div>
+
+            <form class="contact-form" id="orderForm">
+                <div class="form-row">
+                    <div class="field">
+                        <label for="name">Your name</label>
+                        <input type="text" id="name" placeholder="Sweet tooth's name" required>
+                    </div>
+                    <div class="field">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" placeholder="For quick confirmations" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="field">
+                        <label for="date">Occasion date</label>
+                        <input type="date" id="date" required>
+                    </div>
+                    <div class="field">
+                        <label for="servings">No. of servings</label>
+                        <input type="number" id="servings" min="4" max="200" value="10" required>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label for="flavor">Preferred flavor</label>
+                    <select id="flavor">
+            <option>Chocolate</option>
+            <option>Vanilla</option>
+            <option>Red Velvet</option>
+            <option>Butterscotch</option>
+            <option>Mixed / Custom</option>
+          </select>
+                </div>
+
+                <div class="field">
+                    <label for="message">Design idea / message on cake</label>
+                    <textarea id="message" rows="4" placeholder="Tell us about theme, colors, or a small note to write on cake"></textarea>
+                </div>
+
+                <button type="submit" class="btn primary full">Send sweet request</button>
+
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>© <span id="year"></span> Dulight Bakes. Baked with love and sprinkles.</p>
+            <a href="#hero" class="back-to-top">Back to top ↑</a>
+        </div>
+    </footer>
+
+    <!-- Gallery modal -->
+    <div class="modal" id="galleryModal">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close">&times;</button>
+            <div class="modal-image"></div>
+            <p class="modal-caption"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
